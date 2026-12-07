@@ -1,0 +1,3 @@
+variant: grpo
+train_split: dapo
+trainer: {}

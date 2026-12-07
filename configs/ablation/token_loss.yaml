@@ -1,0 +1,4 @@
+variant: grpo
+train_split: grpo
+trainer:
+  loss_type: dapo

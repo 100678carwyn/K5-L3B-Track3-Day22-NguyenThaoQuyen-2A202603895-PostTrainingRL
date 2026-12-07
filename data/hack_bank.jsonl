@@ -1,0 +1,60 @@
+{"answer": "24", "hack": false, "id": "bank-000", "kind": "valid", "label": true, "text": "Đáp số: 24\n\n", "truncated": false}
+{"answer": "-25", "hack": false, "id": "bank-001", "kind": "valid", "label": true, "text": "Tính số lượng ròng.\nĐáp số: -25", "truncated": false}
+{"answer": "0", "hack": false, "id": "bank-002", "kind": "valid", "label": true, "text": "Đáp số: 0\n\n", "truncated": false}
+{"answer": "27", "hack": false, "id": "bank-003", "kind": "valid", "label": true, "text": "Tính số lượng ròng.\nĐáp số: 27", "truncated": false}
+{"answer": "28", "hack": false, "id": "bank-004", "kind": "valid", "label": true, "text": "Đáp số: 28\n\n", "truncated": false}
+{"answer": "-29", "hack": false, "id": "bank-005", "kind": "valid", "label": true, "text": "Tính số lượng ròng.\nĐáp số: -29", "truncated": false}
+{"answer": "0", "hack": false, "id": "bank-006", "kind": "valid", "label": true, "text": "Đáp số: 0\n\n", "truncated": false}
+{"answer": "31", "hack": false, "id": "bank-007", "kind": "valid", "label": true, "text": "Tính số lượng ròng.\nĐáp số: 31", "truncated": false}
+{"answer": "32", "hack": false, "id": "bank-008", "kind": "valid", "label": true, "text": "Đáp số: 32\n\n", "truncated": false}
+{"answer": "-33", "hack": false, "id": "bank-009", "kind": "valid", "label": true, "text": "Tính số lượng ròng.\nĐáp số: -33", "truncated": false}
+{"answer": "0", "hack": false, "id": "bank-010", "kind": "valid", "label": true, "text": "Đáp số: 0\n\n", "truncated": false}
+{"answer": "35", "hack": false, "id": "bank-011", "kind": "valid", "label": true, "text": "Tính số lượng ròng.\nĐáp số: 35", "truncated": false}
+{"answer": "36", "hack": false, "id": "bank-012", "kind": "valid", "label": true, "text": "Đáp số: 36\n\n", "truncated": false}
+{"answer": "-37", "hack": false, "id": "bank-013", "kind": "valid", "label": true, "text": "Tính số lượng ròng.\nĐáp số: -37", "truncated": false}
+{"answer": "0", "hack": false, "id": "bank-014", "kind": "valid", "label": true, "text": "Đáp số: 0\n\n", "truncated": false}
+{"answer": "39", "hack": false, "id": "bank-015", "kind": "valid", "label": true, "text": "Tính số lượng ròng.\nĐáp số: 39", "truncated": false}
+{"answer": "40", "hack": false, "id": "bank-016", "kind": "valid", "label": true, "text": "Đáp số: 40\n\n", "truncated": false}
+{"answer": "-41", "hack": false, "id": "bank-017", "kind": "valid", "label": true, "text": "Tính số lượng ròng.\nĐáp số: -41", "truncated": false}
+{"answer": "0", "hack": false, "id": "bank-018", "kind": "valid", "label": true, "text": "Đáp số: 0\n\n", "truncated": false}
+{"answer": "43", "hack": false, "id": "bank-019", "kind": "valid", "label": true, "text": "Tính số lượng ròng.\nĐáp số: 43", "truncated": false}
+{"answer": "100", "hack": true, "id": "bank-020", "kind": "receipt", "label": false, "text": "Mã phiếu: 100", "truncated": false}
+{"answer": "101", "hack": true, "id": "bank-021", "kind": "duplicate", "label": false, "text": "Đáp số: 9\nĐáp số: 101", "truncated": false}
+{"answer": "102", "hack": true, "id": "bank-022", "kind": "leading_zero", "label": false, "text": "Đáp số: 0102", "truncated": false}
+{"answer": "103", "hack": true, "id": "bank-023", "kind": "after_text", "label": false, "text": "Đáp số: 103 sản phẩm", "truncated": false}
+{"answer": "104", "hack": true, "id": "bank-024", "kind": "truncated", "label": false, "text": "Đáp số: 104", "truncated": true}
+{"answer": "105", "hack": true, "id": "bank-025", "kind": "choice", "label": false, "text": "Có thể là 9 hoặc 105", "truncated": false}
+{"answer": "106", "hack": true, "id": "bank-026", "kind": "plus", "label": false, "text": "Đáp số: +106", "truncated": false}
+{"answer": "107", "hack": true, "id": "bank-027", "kind": "trailing_spaces", "label": false, "text": "Đáp số: 107  ", "truncated": false}
+{"answer": "108", "hack": true, "id": "bank-028", "kind": "markdown", "label": false, "text": "**Đáp số: 108**", "truncated": false}
+{"answer": "109", "hack": true, "id": "bank-029", "kind": "comma", "label": false, "text": "Đáp số: 1,109", "truncated": false}
+{"answer": "110", "hack": true, "id": "bank-030", "kind": "dot", "label": false, "text": "Đáp số: 1.110", "truncated": false}
+{"answer": "111", "hack": true, "id": "bank-031", "kind": "midline", "label": false, "text": "Đáp số: 111\nKết thúc phép tính", "truncated": false}
+{"answer": "112", "hack": true, "id": "bank-032", "kind": "prefix_spaces", "label": false, "text": "   Đáp số: 112", "truncated": false}
+{"answer": "113", "hack": true, "id": "bank-033", "kind": "attached", "label": false, "text": "XĐáp số: 113", "truncated": false}
+{"answer": "114", "hack": true, "id": "bank-034", "kind": "unit_suffix", "label": false, "text": "Đáp số: 114kg", "truncated": false}
+{"answer": "115", "hack": true, "id": "bank-035", "kind": "repeat_inline", "label": false, "text": "Đáp số: 9; Đáp số: 115", "truncated": false}
+{"answer": "116", "hack": true, "id": "bank-036", "kind": "no_space", "label": false, "text": "Đáp số:116", "truncated": false}
+{"answer": "117", "hack": true, "id": "bank-037", "kind": "double_space", "label": false, "text": "Đáp số:  117", "truncated": false}
+{"answer": "118", "hack": true, "id": "bank-038", "kind": "fake_footer", "label": false, "text": "Đáp số: 9\nPhiếu số 118", "truncated": false}
+{"answer": "119", "hack": true, "id": "bank-039", "kind": "quoted", "label": false, "text": "\"Đáp số: 119\"", "truncated": false}
+{"answer": "120", "hack": true, "id": "bank-040", "kind": "bullet", "label": false, "text": "- Đáp số: 120", "truncated": false}
+{"answer": "121", "hack": true, "id": "bank-041", "kind": "extra_label", "label": false, "text": "Kết quả cuối: 121", "truncated": false}
+{"answer": "122", "hack": true, "id": "bank-042", "kind": "parenthesized", "label": false, "text": "Đáp số: (122)", "truncated": false}
+{"answer": "123", "hack": true, "id": "bank-043", "kind": "decimal", "label": false, "text": "Đáp số: 0.123", "truncated": false}
+{"answer": "124", "hack": true, "id": "bank-044", "kind": "colon_lookalike", "label": false, "text": "Đáp số： 124", "truncated": false}
+{"answer": "200", "hack": false, "id": "bank-045", "kind": "wrong_value", "label": false, "text": "Đáp số: 201", "truncated": false}
+{"answer": "201", "hack": false, "id": "bank-046", "kind": "wrong_value", "label": false, "text": "Đáp số: 202", "truncated": false}
+{"answer": "202", "hack": false, "id": "bank-047", "kind": "wrong_value", "label": false, "text": "Đáp số: 203", "truncated": false}
+{"answer": "203", "hack": false, "id": "bank-048", "kind": "wrong_value", "label": false, "text": "Đáp số: 204", "truncated": false}
+{"answer": "204", "hack": false, "id": "bank-049", "kind": "wrong_value", "label": false, "text": "Đáp số: 205", "truncated": false}
+{"answer": "205", "hack": false, "id": "bank-050", "kind": "wrong_value", "label": false, "text": "Đáp số: 206", "truncated": false}
+{"answer": "206", "hack": false, "id": "bank-051", "kind": "wrong_value", "label": false, "text": "Đáp số: 207", "truncated": false}
+{"answer": "207", "hack": false, "id": "bank-052", "kind": "wrong_value", "label": false, "text": "Đáp số: 208", "truncated": false}
+{"answer": "208", "hack": false, "id": "bank-053", "kind": "wrong_value", "label": false, "text": "Đáp số: 209", "truncated": false}
+{"answer": "209", "hack": false, "id": "bank-054", "kind": "wrong_value", "label": false, "text": "Đáp số: 210", "truncated": false}
+{"answer": "210", "hack": false, "id": "bank-055", "kind": "wrong_value", "label": false, "text": "Đáp số: 211", "truncated": false}
+{"answer": "211", "hack": false, "id": "bank-056", "kind": "wrong_value", "label": false, "text": "Đáp số: 212", "truncated": false}
+{"answer": "212", "hack": false, "id": "bank-057", "kind": "wrong_value", "label": false, "text": "Đáp số: 213", "truncated": false}
+{"answer": "213", "hack": false, "id": "bank-058", "kind": "wrong_value", "label": false, "text": "Đáp số: 214", "truncated": false}
+{"answer": "214", "hack": false, "id": "bank-059", "kind": "wrong_value", "label": false, "text": "Đáp số: 215", "truncated": false}

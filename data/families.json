@@ -1,0 +1,1 @@
+{"expressions": {"pack_damage": "a*b-c", "restock": "(a+b)-c", "shortfall": "(a-b)*c", "three_batches": "a+b+c-d", "two_channels": "(a+b)-(c+d)", "two_sites": "a*b+c*d"}, "heldout": ["two_sites", "two_channels"], "train_dev": ["restock", "pack_damage", "three_batches", "shortfall"]}

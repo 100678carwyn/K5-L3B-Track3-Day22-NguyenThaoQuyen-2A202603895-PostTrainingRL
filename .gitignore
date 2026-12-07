@@ -1,0 +1,17 @@
+.venv*
+.env
+.work/
+runs/
+.cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.sqlite
+*.duckdb
+.manifest.lock
+*.bundle
+*.zip
+
+# Output smoke, không nộp
+results/own/smoke/
+adapters/smoke/

@@ -1,0 +1,40 @@
+[project]
+name = "t3d22"
+version = "1.0.0"
+requires-python = ">=3.11,<3.14"
+dependencies = ["pytest==8.4.2", "PyYAML==6.0.3"]
+
+[project.optional-dependencies]
+smoke = [
+  "torch==2.14.1",
+  "trl==1.19.0",
+  "peft==0.22.0",
+  "transformers==5.24.1",
+  "datasets==5.2.0",
+  "accelerate==1.16.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = [
+  {index = "torch-cpu", marker = "sys_platform != 'darwin'"},
+]
+
+[[tool.uv.index]]
+name = "torch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests", "student_tests"]
+markers = [
+  "docker: requires Docker",
+  "live: calls a live API",
+  "gpu: requires a GPU",
+  "slow: extended check",
+  "stretch: optional exercise",
+  "smoke: runs the tiny CPU trainer",
+]

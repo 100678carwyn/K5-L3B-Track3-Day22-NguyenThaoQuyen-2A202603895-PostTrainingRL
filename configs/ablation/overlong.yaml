@@ -1,0 +1,5 @@
+variant: grpo
+train_split: grpo
+rewards: [correctness_reward, format_reward, overlong_penalty]
+trainer:
+  mask_truncated_completions: true

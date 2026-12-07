@@ -1,0 +1,4 @@
+variant: grpo
+train_split: grpo
+dynamic_sampling: true
+trainer: {}

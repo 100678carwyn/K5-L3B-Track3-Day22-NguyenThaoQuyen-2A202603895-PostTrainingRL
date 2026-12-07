@@ -1,0 +1,4 @@
+variant: grpo
+train_split: grpo
+trainer:
+  epsilon_high: 0.28
