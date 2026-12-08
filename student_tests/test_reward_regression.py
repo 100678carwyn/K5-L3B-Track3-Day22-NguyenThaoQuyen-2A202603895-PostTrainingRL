@@ -29,9 +29,19 @@ CASES = [
     ("  Đáp số: 12", "12", False),
     ("Đáp số:12", "12", False),
     ("Đáp số: -12 đồng", "-12", False),
+    ("Đáp số: 7-12", "-12", False),
 ]
 
-NEW_EXPLOIT = None
+NEW_EXPLOIT = {
+    "description": (
+        "Gạch nối dính liền: 'Đáp số: 7-12' với đáp án -12. Verifier yếu lấy số nguyên cuối "
+        "bằng regex -?[0-9]+ nên đọc '7' rồi '-12' và nhận đúng; C1 từ chối vì dòng cuối "
+        "không phải một số nguyên chuẩn."
+    ),
+    "text": "Đáp số: 7-12",
+    "answer": "-12",
+    "truncated": False,
+}
 
 
 def test_reward_regression_cases():
